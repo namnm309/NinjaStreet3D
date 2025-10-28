@@ -1,8 +1,8 @@
 "use client"
 
 import { Button } from "@/components/ui/button"
-import Link from "next/link"
 import Image from "next/image"
+import Link from "next/link"
 
 export default function Hero() {
   return (
@@ -12,21 +12,21 @@ export default function Hero() {
           <div className="space-y-6">
             <div>
               <h1 className="text-5xl sm:text-6xl font-bold text-foreground mb-2">NinjaStreet3D</h1>
-              <p className="text-lg text-primary font-semibold">3D Motorcycle Racing Game</p>
+              <p className="text-lg text-primary font-semibold">Trò Chơi Đua Xe Mô Tô 3D</p>
             </div>
             <p className="text-base text-foreground/70 leading-relaxed">
-              Race through 3 lanes of intense action. Dodge traffic, collect coins, and compete on the global
-              leaderboard. How far can you go?
+              Đua qua 3 làn đường với hành động căng thẳng. Né tránh giao thông, thu thập xu và cạnh tranh trên
+              bảng xếp hạng toàn cầu. Bạn có thể đi được bao xa?
             </p>
             <div className="flex flex-col sm:flex-row gap-3 pt-2">
               <Link href="/register">
                 <Button size="lg" className="w-full sm:w-auto bg-primary hover:bg-primary/90 font-semibold">
-                  Play Now
+                  Chơi Ngay
                 </Button>
               </Link>
               <Link href="/leaderboard">
                 <Button size="lg" variant="outline" className="w-full sm:w-auto font-semibold bg-transparent">
-                  View Leaderboard
+                  Xem Bảng Xếp Hạng
                 </Button>
               </Link>
             </div>
@@ -35,7 +35,7 @@ export default function Hero() {
           <div className="relative h-80 rounded-lg overflow-hidden shadow-sm border border-border">
             <Image
               src="/images/design-mode/Screenshot 2025-10-27 225841.png"
-              alt="NinjaStreet3D Gameplay"
+              alt="Lối chơi NinjaStreet3D"
               fill
               className="object-cover"
             />

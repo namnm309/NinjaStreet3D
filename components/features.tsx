@@ -3,23 +3,23 @@
 export default function Features() {
   const features = [
     {
-      title: "3-Lane Racing",
-      description: "Navigate through three lanes of intense traffic.",
+      title: "3 Làn đua ",
+      description: "Di chuyển qua ba làn đường có lưu lượng giao thông đông đúc.",
       icon: "🏍",
     },
     {
-      title: "Collect Rewards",
-      description: "Gather coins and gems for upgrades.",
+      title: "Nhận Thưởng",
+      description: "Thu thập tiền xu và đá quý để nâng cấp.",
       icon: "💰",
     },
     {
-      title: "Global Rankings",
-      description: "Compete with players worldwide.",
+      title: "Bảng Xếp Hạng Toàn Cầu",
+      description: "Cạnh tranh với người chơi trên toàn thế giới.",
       icon: "🏆",
     },
     {
-      title: "Power-Ups",
-      description: "Unlock special abilities to boost performance.",
+      title: "Tăng Cường",
+      description: "Mở khóa khả năng đặc biệt để tăng cường hiệu suất.",
       icon: "⚡",
     },
   ]
@@ -28,8 +28,8 @@ export default function Features() {
     <section className="py-16 sm:py-24 bg-muted/20">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-4xl font-bold text-foreground mb-3">Game Features</h2>
-          <p className="text-base text-foreground/60">Experience the ultimate 3D motorcycle racing</p>
+          <h2 className="text-4xl font-bold text-foreground mb-3">Tính Năng Trò Chơi</h2>
+          <p className="text-base text-foreground/60">Trải nghiệm đua xe mô tô 3D tuyệt đỉnh</p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">

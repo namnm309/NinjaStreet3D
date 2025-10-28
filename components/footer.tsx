@@ -12,30 +12,30 @@ export default function Footer() {
                 NinjaStreet3d
               </span>
             </h3>
-            <p className="text-sm text-foreground/70">The ultimate 3D motorcycle racing experience.</p>
+            <p className="text-sm text-foreground/70">Trải nghiệm đua xe mô tô 3D tuyệt đỉnh.</p>
           </div>
           <div>
-            <h4 className="font-black text-foreground mb-4 uppercase tracking-wider text-secondary">Game</h4>
+            <h4 className="font-black text-foreground mb-4 uppercase tracking-wider text-secondary">Trò Chơi</h4>
             <ul className="space-y-2 text-sm text-foreground/70">
               <li>
                 <a href="#" className="hover:text-primary transition font-semibold">
-                  Download
+                  Tải Xuống
                 </a>
               </li>
               <li>
                 <a href="#" className="hover:text-primary transition font-semibold">
-                  How to Play
+                  Cách Chơi
                 </a>
               </li>
               <li>
                 <a href="#" className="hover:text-primary transition font-semibold">
-                  Updates
+                  Cập Nhật
                 </a>
               </li>
             </ul>
           </div>
           <div>
-            <h4 className="font-black text-foreground mb-4 uppercase tracking-wider text-secondary">Community</h4>
+            <h4 className="font-black text-foreground mb-4 uppercase tracking-wider text-secondary">Cộng Đồng</h4>
             <ul className="space-y-2 text-sm text-foreground/70">
               <li>
                 <a href="#" className="hover:text-primary transition font-semibold">
@@ -49,27 +49,27 @@ export default function Footer() {
               </li>
               <li>
                 <a href="#" className="hover:text-primary transition font-semibold">
-                  Forums
+                  Diễn Đàn
                 </a>
               </li>
             </ul>
           </div>
           <div>
-            <h4 className="font-black text-foreground mb-4 uppercase tracking-wider text-secondary">Legal</h4>
+            <h4 className="font-black text-foreground mb-4 uppercase tracking-wider text-secondary">Pháp Lý</h4>
             <ul className="space-y-2 text-sm text-foreground/70">
               <li>
                 <a href="#" className="hover:text-primary transition font-semibold">
-                  Privacy
+                  Quyền Riêng Tư
                 </a>
               </li>
               <li>
                 <a href="#" className="hover:text-primary transition font-semibold">
-                  Terms
+                  Điều Khoản
                 </a>
               </li>
               <li>
                 <a href="#" className="hover:text-primary transition font-semibold">
-                  Contact
+                  Liên Hệ
                 </a>
               </li>
             </ul>

@@ -6,28 +6,28 @@ export default function Gallery() {
   const screenshots = [
     {
       src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot%202025-10-27%20225814-PL3ofXiHG2XHVn7H4HBMxAESTtM3zv.png",
-      alt: "Loading Screen - Motorcycle on 3-lane road",
-      title: "Loading Screen",
+      alt: "Màn hình tải - Xe mô tô trên đường 3 làn",
+      title: "Màn Hình Tải",
     },
     {
       src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot%202025-10-27%20225923-ZffoCjuAZoYKz95f0H0FG8mGegcNCj.png",
-      alt: "Game Over Screen - Score and rewards display",
-      title: "Game Over Screen",
+      alt: "Màn hình kết thúc - Hiển thị điểm số và phần thưởng",
+      title: "Màn Hình Kết Thúc",
     },
     {
       src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot%202025-10-27%20225901-1V6m4D8LI3Vw6pWnGJ9AxRfjZPM8tx.png",
-      alt: "Gameplay HUD - Real-time score tracking",
-      title: "Gameplay HUD",
+      alt: "Giao diện chơi - Theo dõi điểm số thời gian thực",
+      title: "Giao Diện Chơi",
     },
     {
       src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot%202025-10-27%20225948-f39oSPlXSddqxRb13jF9Y6lQYkmXS2.png",
-      alt: "Shop Screen - In-game purchases",
-      title: "Shop & Store",
+      alt: "Màn hình cửa hàng - Mua sắm trong game",
+      title: "Cửa Hàng",
     },
     {
       src: "https://hebbkx1anhila5yf.public.blob.vercel-storage.com/Screenshot%202025-10-27%20225841-6WLvjT9h0Zv5rXIbqLH17HW1VTb77I.png",
-      alt: "Main Menu - Game hub with options",
-      title: "Main Menu",
+      alt: "Menu chính - Trung tâm game với các tùy chọn",
+      title: "Menu Chính",
     },
   ]
 
@@ -35,8 +35,8 @@ export default function Gallery() {
     <section className="py-16 sm:py-24 bg-white">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
-          <h2 className="text-4xl font-bold text-foreground mb-3">Game Gallery</h2>
-          <p className="text-base text-foreground/60">Explore the intense 3D motorcycle racing experience</p>
+          <h2 className="text-4xl font-bold text-foreground mb-3">Thư Viện Ảnh Game</h2>
+          <p className="text-base text-foreground/60">Khám phá trải nghiệm đua xe mô tô 3D căng thẳng</p>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

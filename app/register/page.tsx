@@ -2,11 +2,11 @@
 
 import type React from "react"
 
-import { useState } from "react"
-import { useRouter } from "next/navigation"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import Link from "next/link"
+import { useRouter } from "next/navigation"
+import { useState } from "react"
 
 export default function RegisterPage() {
   const router = useRouter()
@@ -31,7 +31,7 @@ export default function RegisterPage() {
       const data = await response.json()
 
       if (!response.ok) {
-        setError(data.error || "Registration failed")
+        setError(data.error || "Đăng ký thất bại")
         return
       }
 
@@ -39,7 +39,7 @@ export default function RegisterPage() {
       localStorage.setItem("nickname", nickname)
       router.push("/dashboard")
     } catch (err) {
-      setError("An error occurred. Please try again.")
+      setError("Có lỗi xảy ra. Vui lòng thử lại.")
     } finally {
       setLoading(false)
     }
@@ -55,13 +55,13 @@ export default function RegisterPage() {
           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
           </svg>
-          Back to Home
+          Về Trang Chủ
         </Link>
 
         <div className="bg-card border border-border rounded-lg p-8 space-y-6">
           <div className="text-center">
-            <h1 className="text-2xl font-bold text-foreground mb-2">Create Account</h1>
-            <p className="text-muted-foreground">Join GameHub and start competing</p>
+            <h1 className="text-2xl font-bold text-foreground mb-2">Tạo Tài Khoản</h1>
+            <p className="text-muted-foreground">Tham gia NinjaStreet3D và bắt đầu cạnh tranh</p>
           </div>
 
           <form onSubmit={handleRegister} className="space-y-4">
@@ -69,7 +69,7 @@ export default function RegisterPage() {
               <label className="block text-sm font-medium text-foreground mb-2">Email</label>
               <Input
                 type="email"
-                placeholder="you@example.com"
+                placeholder="ban@example.com"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required
@@ -77,10 +77,10 @@ export default function RegisterPage() {
             </div>
 
             <div>
-              <label className="block text-sm font-medium text-foreground mb-2">Nickname</label>
+              <label className="block text-sm font-medium text-foreground mb-2">Biệt Danh</label>
               <Input
                 type="text"
-                placeholder="Your gaming nickname"
+                placeholder="Biệt danh game của bạn"
                 value={nickname}
                 onChange={(e) => setNickname(e.target.value)}
                 required
@@ -88,7 +88,7 @@ export default function RegisterPage() {
             </div>
 
             <div>
-              <label className="block text-sm font-medium text-foreground mb-2">Password</label>
+              <label className="block text-sm font-medium text-foreground mb-2">Mật Khẩu</label>
               <Input
                 type="password"
                 placeholder="••••••••"
@@ -105,14 +105,14 @@ export default function RegisterPage() {
             )}
 
             <Button type="submit" className="w-full" disabled={loading}>
-              {loading ? "Creating account..." : "Sign Up"}
+              {loading ? "Đang tạo tài khoản..." : "Đăng Ký"}
             </Button>
           </form>
 
           <div className="text-center text-sm">
-            <span className="text-muted-foreground">Already have an account? </span>
+            <span className="text-muted-foreground">Đã có tài khoản? </span>
             <Link href="/login" className="text-primary hover:underline font-medium">
-              Login
+              Đăng nhập
             </Link>
           </div>
         </div>

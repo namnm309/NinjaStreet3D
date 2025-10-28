@@ -1,9 +1,9 @@
 "use client"
 
-import Link from "next/link"
 import { Button } from "@/components/ui/button"
+import Link from "next/link"
 import { useRouter } from "next/navigation"
-import { useState, useEffect } from "react"
+import { useEffect, useState } from "react"
 
 export default function Navigation() {
   const router = useRouter()
@@ -34,7 +34,7 @@ export default function Navigation() {
 
           <div className="flex items-center gap-6">
             <Link href="/leaderboard" className="text-sm font-medium text-foreground/70 hover:text-primary transition">
-              Leaderboard
+              Bảng Xếp Hạng
             </Link>
             {isLoggedIn ? (
               <>
@@ -42,7 +42,7 @@ export default function Navigation() {
                   href="/dashboard"
                   className="text-sm font-medium text-foreground/70 hover:text-primary transition"
                 >
-                  Dashboard
+                  Bảng Điều Khiển
                 </Link>
                 <Button
                   variant="ghost"
@@ -50,19 +50,19 @@ export default function Navigation() {
                   onClick={handleLogout}
                   className="text-foreground/70 hover:text-foreground"
                 >
-                  Logout
+                  Đăng Xuất
                 </Button>
               </>
             ) : (
               <>
                 <Link href="/login">
                   <Button variant="ghost" size="sm" className="text-foreground/70 hover:text-foreground">
-                    Login
+                    Đăng Nhập
                   </Button>
                 </Link>
                 <Link href="/register">
                   <Button size="sm" className="bg-primary text-primary-foreground hover:bg-primary/90 font-medium">
-                    Sign Up
+                    Đăng Ký
                   </Button>
                 </Link>
               </>

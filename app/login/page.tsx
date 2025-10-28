@@ -2,11 +2,11 @@
 
 import type React from "react"
 
-import { useState } from "react"
-import { useRouter } from "next/navigation"
 import { Button } from "@/components/ui/button"
 import { Input } from "@/components/ui/input"
 import Link from "next/link"
+import { useRouter } from "next/navigation"
+import { useState } from "react"
 
 export default function LoginPage() {
   const router = useRouter()
@@ -30,7 +30,7 @@ export default function LoginPage() {
       const data = await response.json()
 
       if (!response.ok) {
-        setError(data.error || "Login failed")
+        setError(data.error || "Đăng nhập thất bại")
         return
       }
 
@@ -38,7 +38,7 @@ export default function LoginPage() {
       localStorage.setItem("nickname", data.nickname)
       router.push("/dashboard")
     } catch (err) {
-      setError("An error occurred. Please try again.")
+      setError("Có lỗi xảy ra. Vui lòng thử lại.")
     } finally {
       setLoading(false)
     }
@@ -54,13 +54,13 @@ export default function LoginPage() {
           <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 19l-7-7 7-7" />
           </svg>
-          Back to Home
+          Về Trang Chủ
         </Link>
 
         <div className="bg-card border border-border rounded-lg p-8 space-y-6">
           <div className="text-center">
-            <h1 className="text-2xl font-bold text-foreground mb-2">Welcome Back</h1>
-            <p className="text-muted-foreground">Login to your GameHub account</p>
+            <h1 className="text-2xl font-bold text-foreground mb-2">Chào Mừng Trở Lại</h1>
+            <p className="text-muted-foreground">Đăng nhập vào tài khoản NinjaStreet3D của bạn</p>
           </div>
 
           <form onSubmit={handleLogin} className="space-y-4">
@@ -68,7 +68,7 @@ export default function LoginPage() {
               <label className="block text-sm font-medium text-foreground mb-2">Email</label>
               <Input
                 type="email"
-                placeholder="you@example.com"
+                placeholder="ban@example.com"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required
@@ -76,7 +76,7 @@ export default function LoginPage() {
             </div>
 
             <div>
-              <label className="block text-sm font-medium text-foreground mb-2">Password</label>
+              <label className="block text-sm font-medium text-foreground mb-2">Mật Khẩu</label>
               <Input
                 type="password"
                 placeholder="••••••••"
@@ -93,14 +93,14 @@ export default function LoginPage() {
             )}
 
             <Button type="submit" className="w-full" disabled={loading}>
-              {loading ? "Logging in..." : "Login"}
+              {loading ? "Đang đăng nhập..." : "Đăng Nhập"}
             </Button>
           </form>
 
           <div className="text-center text-sm">
-            <span className="text-muted-foreground">Don't have an account? </span>
+            <span className="text-muted-foreground">Chưa có tài khoản? </span>
             <Link href="/register" className="text-primary hover:underline font-medium">
-              Sign up
+              Đăng ký
             </Link>
           </div>
         </div>
